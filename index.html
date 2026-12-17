@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-Hant">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="theme-color" content="#f8f7ff" />
+		<meta name="description" content="用 Bootstrap 與 Vite 打造快速、彈性又好看的網站。認識 Bootstrap Studio UI Kit。" />
+		<title>Bootstrap Studio — 把好點子變成好介面</title>
+	</head>
+	<body>
+		<header class="site-header">
+			<nav class="navbar navbar-expand-lg container py-3" aria-label="主要導覽">
+				<a class="navbar-brand brand-mark" href="#home" aria-label="Bootstrap Studio 首頁">
+					<span class="brand-icon"><i class="bi bi-bootstrap-fill"></i></span>
+					<span>bootstrap<span class="brand-light">studio</span></span>
+				</a>
+				<button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="切換導覽列">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="mainNav">
+					<ul class="navbar-nav mx-auto gap-lg-3">
+						<li class="nav-item"><a class="nav-link" href="#features">功能特色</a></li>
+						<li class="nav-item"><a class="nav-link" href="#showcase">介面展示</a></li>
+						<li class="nav-item"><a class="nav-link" href="#pricing">方案價格</a></li>
+					</ul>
+					<a class="btn btn-outline-primary rounded-pill px-4 nav-cta" href="https://getbootstrap.com/" target="_blank" rel="noreferrer">了解 Bootstrap <i class="bi bi-arrow-up-right ms-1"></i></a>
+				</div>
+			</nav>
+		</header>
+
+		<main>
+			<section class="hero-section" id="home">
+				<div class="container hero-container">
+					<div class="row align-items-center gy-5">
+						<div class="col-lg-6 hero-copy">
+							<div class="eyebrow"><span class="eyebrow-dot"></span> 新一代的網頁設計起點</div>
+							<h1>把好點子，<br /><span>變成好介面。</span></h1>
+							<p class="hero-description">運用 Bootstrap 的彈性元件，從靈感到上線更簡單。為每一個想法，打造清晰、俐落又令人喜歡的數位體驗。</p>
+							<div class="d-flex flex-wrap gap-3 hero-actions">
+								<a class="btn btn-primary btn-lg rounded-pill px-4" href="#showcase">探索介面 <i class="bi bi-arrow-right ms-2"></i></a>
+								<a class="btn btn-light btn-lg rounded-pill px-4 demo-button" href="#features"><i class="bi bi-play-circle me-2"></i>看看有什麼</a>
+							</div>
+							<div class="hero-proof"><div class="avatar-stack"><span>小</span><span>美</span><span>設</span></div><div><strong>為創意工作者而設計</strong><small>簡單上手，專注創造</small></div><i class="bi bi-stars proof-star"></i></div>
+						</div>
+						<div class="col-lg-6">
+							<div class="preview-wrap" id="showcase">
+								<div class="floating-note note-top"><span class="note-icon"><i class="bi bi-lightning-charge-fill"></i></span><span><strong>靈感正在發生</strong><small>今天，做點不一樣的</small></span></div>
+								<div class="dashboard-card">
+									<div class="dashboard-top"><div class="window-dots"><i></i><i></i><i></i></div><span>studio.design</span><i class="bi bi-three-dots"></i></div>
+									<div class="dashboard-body">
+										<aside class="dash-sidebar"><div class="dash-logo"><i class="bi bi-bootstrap-fill"></i></div><span class="side-active"><i class="bi bi-grid-1x2-fill"></i></span><span><i class="bi bi-layers"></i></span><span><i class="bi bi-palette"></i></span><span><i class="bi bi-gear"></i></span><div class="side-avatar">A</div></aside>
+										<div class="dash-content">
+											<div class="dash-welcome"><div><small>星期一，早安 ☀️</small><h3>你的工作空間</h3></div><div class="dash-add"><i class="bi bi-plus-lg"></i></div></div>
+											<div class="dash-stats"><div class="stat-box stat-purple"><i class="bi bi-window-stack"></i><small>專案總數</small><strong>12</strong><span>本週 +2</span></div><div class="stat-box stat-peach"><i class="bi bi-check2-circle"></i><small>已完成</small><strong>08</strong><span>進度很棒！</span></div></div>
+											<div class="project-heading"><strong>最近的專案</strong><a href="#pricing">查看全部 <i class="bi bi-arrow-up-right"></i></a></div>
+											<div class="project-row"><div class="project-thumb thumb-one"><i class="bi bi-flower1"></i></div><div class="project-info"><strong>Bloom 品牌識別</strong><small>更新於 2 小時前</small></div><span class="project-menu"><i class="bi bi-three-dots"></i></span></div>
+											<div class="project-row"><div class="project-thumb thumb-two"><i class="bi bi-cup-hot"></i></div><div class="project-info"><strong>日常咖啡電商</strong><small>更新於昨天</small></div><span class="project-menu"><i class="bi bi-three-dots"></i></span></div>
+										</div>
+									</div>
+								</div>
+								<div class="floating-note note-bottom"><i class="bi bi-heart-fill"></i><span>每個細節，都剛剛好</span></div>
+								<span class="hero-orbit orbit-one"></span><span class="hero-orbit orbit-two"></span>
+							</div>
+						</div>
+					</div>
+					<div class="hero-bottom"><span>靈感，不需要等完美才開始。</span><span class="scroll-cue">往下探索 <i class="bi bi-arrow-down"></i></span></div>
+				</div>
+			</section>
+
+			<section class="features-section section-pad" id="features">
+				<div class="container">
+					<div class="section-heading text-center mx-auto"><div class="eyebrow justify-content-center">為你的下一步準備好了</div><h2>少一點繁瑣，<span>多一點創意。</span></h2><p>從可靠的基礎開始，讓每個頁面都擁有一致、舒服的節奏。</p></div>
+					<div class="row g-4 feature-grid">
+						<div class="col-md-4"><article class="feature-card"><div class="feature-icon icon-lilac"><i class="bi bi-grid-3x3-gap-fill"></i></div><h3>靈活的元件</h3><p>善用 Bootstrap 網格與元件，快速排列出符合需求的版面。</p><a href="https://getbootstrap.com/docs/5.3/components/" target="_blank" rel="noreferrer">探索元件 <i class="bi bi-arrow-up-right"></i></a></article></div>
+						<div class="col-md-4"><article class="feature-card"><div class="feature-icon icon-mint"><i class="bi bi-phone"></i></div><h3>每個螢幕都好看</h3><p>從手機到桌機，響應式設計讓內容自然地呈現於每個尺寸。</p><a href="https://getbootstrap.com/docs/5.3/layout/breakpoints/" target="_blank" rel="noreferrer">認識響應式 <i class="bi bi-arrow-up-right"></i></a></article></div>
+						<div class="col-md-4"><article class="feature-card"><div class="feature-icon icon-peach"><i class="bi bi-magic"></i></div><h3>打造自己的風格</h3><p>透過主題色彩、圓角與留白，為熟悉的元件注入個性。</p><a href="#pricing">開始設計 <i class="bi bi-arrow-right"></i></a></article></div>
+					</div>
+				</div>
+			</section>
+
+			<section class="quote-section">
+				<div class="container"><div class="quote-card"><div class="quote-mark">“</div><blockquote>設計不是把更多東西放進去，<br class="d-none d-md-block" />而是讓重要的事，變得更清楚。</blockquote><div class="quote-byline"><span class="quote-avatar">L</span><span><strong>Lisa Chen</strong><small>獨立設計師・創意工作者</small></span></div><div class="quote-decoration decor-a"></div><div class="quote-decoration decor-b"></div></div></div>
+			</section>
+
+			<section class="pricing-section section-pad" id="pricing">
+				<div class="container">
+					<div class="pricing-panel"><div class="row align-items-center gy-4"><div class="col-lg-7"><div class="eyebrow">下一個好點子，從這裡開始</div><h2>準備好開始<br />你的下一個專案了嗎？</h2><p>Bootstrap 是開源且免費的工具。帶著你的想法，從今天開始打造。</p><a class="btn btn-primary btn-lg rounded-pill px-4" href="https://getbootstrap.com/docs/5.3/getting-started/introduction/" target="_blank" rel="noreferrer">免費開始使用 <i class="bi bi-arrow-up-right ms-2"></i></a></div><div class="col-lg-5"><div class="price-art"><div class="price-orbit"></div><div class="price-note"><i class="bi bi-bootstrap-fill"></i><span>開源 · 免費 · 好上手</span><i class="bi bi-sparkle"></i></div><div class="price-sticker sticker-one">Design</div><div class="price-sticker sticker-two">✳</div><div class="price-sticker sticker-three">Make it<br />happen!</div></div></div></div></div>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer"><div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3"><a class="navbar-brand brand-mark" href="#home"><span class="brand-icon"><i class="bi bi-bootstrap-fill"></i></span><span>bootstrap<span class="brand-light">studio</span></span></a><p>把靈感，做成看得見的樣子。<span>© 2026 Bootstrap Studio</span></p><a class="footer-top" href="#home" aria-label="回到頁面頂端"><i class="bi bi-arrow-up"></i></a></div></footer>
+		<script type="module" src="/src/main.js"></script>
+	</body>
+</html>
